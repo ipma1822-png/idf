@@ -1,0 +1,20 @@
+IDF 게시판 복구/완성 패치 v2
+
+중요: index.html은 포함하지 않았습니다. 최신 메인화면을 절대 덮어쓰지 않습니다.
+업로드 파일:
+- pages/notice.html
+- pages/community.html
+- pages/board-write.html
+- pages/board-post.html
+- assets/css/board.css
+- assets/js/board.js
+
+수정사항:
+- 최신 IDF형 메가메뉴/모바일 가로메뉴 스타일 적용
+- 게시판 화면에서 국제드론순찰대(IDP) 문구 제거
+- 담당자 이영기 총재 / 010-2044-4743
+- 울산시 성안로 142번지 3층 (백양사거리 우측)
+- ones909@hanmail.net
+- 공지사항/자유게시판 검색, 글보기, 자유게시판 글쓰기, 댓글 테스트 기능
+
+현재 데이터 저장은 localStorage 테스트 방식입니다. 이후 Supabase 연결 단계에서 공용 온라인 게시판으로 전환합니다.
